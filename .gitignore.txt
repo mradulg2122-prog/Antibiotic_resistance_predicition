@@ -1,0 +1,8 @@
+model.pkl
+
+encoders(1).pkl
+
+__pycache__/
+node_modules/
+.env
+*.log
